@@ -12,7 +12,7 @@ export default function Contact({ styles }) {
       </p>
         <div style={styles.contactBox}>
           <p><strong>Call / WhatsApp:</strong> +91 83094 94317</p>
-          <p><strong>Email:</strong> hello@cleartrustdigital.com</p>
+          <p><strong>Email:</strong> srikanthbandaru79@gmail.com</p>
           <p><strong>Location:</strong> India</p>
         </div>
 
